@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="440" viewBox="0 0 920 440">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }</style>
+<text x="460.0" y="28" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Document Retention Funnel Across 40 Common Crawl WET Files (CC-MAIN-2026-17)</text>
+<text x="225" y="67" text-anchor="end" font-size="11.5" fill="#1f2937">Raw WET records</text>
+<rect x="235" y="52" width="555.0" height="22" rx="3" fill="#64748b"/>
+<text x="798.0" y="67" font-size="11" fill="#374151">855,149 (100.0%)</text>
+<text x="225" y="98" text-anchor="end" font-size="11.5" fill="#1f2937">After URL filter</text>
+<rect x="235" y="83" width="515.6" height="22" rx="3" fill="#475569"/>
+<text x="758.6" y="98" font-size="11" fill="#374151">794,397 (92.9%)</text>
+<text x="225" y="129" text-anchor="end" font-size="11.5" fill="#1f2937">After &gt;=50 words pre-check</text>
+<rect x="235" y="114" width="485.5" height="22" rx="3" fill="#3b82f6"/>
+<text x="728.5" y="129" font-size="11" fill="#374151">748,086 (87.5%)</text>
+<text x="225" y="160" text-anchor="end" font-size="11.5" fill="#1f2937">After English LID (&gt;=0.70)</text>
+<rect x="235" y="145" width="140.5" height="22" rx="3" fill="#2563eb"/>
+<text x="383.5" y="160" font-size="11" fill="#374151">216,515 (25.3%)</text>
+<text x="225" y="191" text-anchor="end" font-size="11.5" fill="#1f2937">After line boilerplate clean</text>
+<rect x="235" y="176" width="138.4" height="22" rx="3" fill="#1d4ed8"/>
+<text x="381.4" y="191" font-size="11" fill="#374151">213,309 (24.9%)</text>
+<text x="225" y="222" text-anchor="end" font-size="11.5" fill="#1f2937">After Gopher quality filter</text>
+<rect x="235" y="207" width="131.1" height="22" rx="3" fill="#0891b2"/>
+<text x="374.1" y="222" font-size="11" fill="#374151">202,070 (23.6%)</text>
+<text x="225" y="253" text-anchor="end" font-size="11.5" fill="#1f2937">After extra heuristics</text>
+<rect x="235" y="238" width="72.2" height="22" rx="3" fill="#0d9488"/>
+<text x="315.2" y="253" font-size="11" fill="#374151">111,253 (13.0%)</text>
+<text x="225" y="284" text-anchor="end" font-size="11.5" fill="#1f2937">After NSFW &amp; Toxic filters</text>
+<rect x="235" y="269" width="72.1" height="22" rx="3" fill="#059669"/>
+<text x="315.1" y="284" font-size="11" fill="#374151">111,166 (13.0%)</text>
+<text x="225" y="315" text-anchor="end" font-size="11.5" fill="#1f2937">After Wiki+Paloma classifiers</text>
+<rect x="235" y="300" width="32.3" height="22" rx="3" fill="#16a34a"/>
+<text x="275.3" y="315" font-size="11" fill="#374151">49,813 (5.8%)</text>
+<text x="225" y="346" text-anchor="end" font-size="11.5" fill="#1f2937">After Paloma 13-gram decontam</text>
+<rect x="235" y="331" width="32.2" height="22" rx="3" fill="#65a30d"/>
+<text x="275.2" y="346" font-size="11" fill="#374151">49,540 (5.8%)</text>
+<text x="225" y="377" text-anchor="end" font-size="11.5" fill="#1f2937">After exact line dedup</text>
+<rect x="235" y="362" width="31.1" height="22" rx="3" fill="#ca8a04"/>
+<text x="274.1" y="377" font-size="11" fill="#374151">47,882 (5.6%)</text>
+<text x="225" y="408" text-anchor="end" font-size="11.5" fill="#1f2937">Final after MinHash+LSH dedup</text>
+<rect x="235" y="393" width="31.1" height="22" rx="3" fill="#ea580c"/>
+<text x="274.1" y="408" font-size="11" fill="#374151">47,878 (5.6%)</text>
+</svg>

@@ -1,0 +1,5 @@
+{"step": 0, "wall_sec": 10.34, "val_reward": 0.0009765625, "val_format_reward": 0.5068359375, "val_answer_reward": 0.0009765625, "val_avg_response_len": 110.123046875, "val_elapsed_sec": 10.33}
+{"step": 20, "wall_sec": 130.96, "val_reward": 0.361328125, "val_format_reward": 0.96875, "val_answer_reward": 0.361328125, "val_avg_response_len": 166.82421875, "val_elapsed_sec": 13.08}
+{"step": 40, "wall_sec": 304.31, "val_reward": 0.482421875, "val_format_reward": 0.9345703125, "val_answer_reward": 0.482421875, "val_avg_response_len": 184.7255859375, "val_elapsed_sec": 13.21}
+{"step": 60, "wall_sec": 482.91, "val_reward": 0.455078125, "val_format_reward": 0.9814453125, "val_answer_reward": 0.455078125, "val_avg_response_len": 183.0390625, "val_elapsed_sec": 13.42}
+{"step": 80, "wall_sec": 664.45, "val_reward": 0.4482421875, "val_format_reward": 0.9736328125, "val_answer_reward": 0.4482421875, "val_avg_response_len": 218.1123046875, "val_elapsed_sec": 15.07}

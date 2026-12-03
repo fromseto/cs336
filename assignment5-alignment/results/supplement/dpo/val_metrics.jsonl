@@ -1,0 +1,17 @@
+{"step": 0, "wall_sec": 0.0, "val_loss": 0.6931471824645996, "val_acc_raw_lp": 0.46, "val_acc_implicit_reward": 0.0}
+{"step": 50, "wall_sec": 145.92, "val_loss": 0.6780626660585404, "val_acc_raw_lp": 0.46, "val_acc_implicit_reward": 0.6}
+{"step": 100, "wall_sec": 296.82, "val_loss": 0.6736408799886704, "val_acc_raw_lp": 0.455, "val_acc_implicit_reward": 0.595}
+{"step": 150, "wall_sec": 441.83, "val_loss": 0.6731773415207862, "val_acc_raw_lp": 0.455, "val_acc_implicit_reward": 0.59}
+{"step": 200, "wall_sec": 585.86, "val_loss": 0.6723137575387955, "val_acc_raw_lp": 0.455, "val_acc_implicit_reward": 0.585}
+{"step": 250, "wall_sec": 731.82, "val_loss": 0.6697617076337338, "val_acc_raw_lp": 0.45, "val_acc_implicit_reward": 0.595}
+{"step": 300, "wall_sec": 877.28, "val_loss": 0.6711537839472294, "val_acc_raw_lp": 0.45, "val_acc_implicit_reward": 0.595}
+{"step": 350, "wall_sec": 1021.6, "val_loss": 0.6676382774114609, "val_acc_raw_lp": 0.45, "val_acc_implicit_reward": 0.6}
+{"step": 400, "wall_sec": 1184.5, "val_loss": 0.6681527030467987, "val_acc_raw_lp": 0.45, "val_acc_implicit_reward": 0.565}
+{"step": 450, "wall_sec": 1330.17, "val_loss": 0.6670423138141632, "val_acc_raw_lp": 0.45, "val_acc_implicit_reward": 0.56}
+{"step": 500, "wall_sec": 1476.63, "val_loss": 0.6645197938382625, "val_acc_raw_lp": 0.45, "val_acc_implicit_reward": 0.575}
+{"step": 550, "wall_sec": 1620.2, "val_loss": 0.6625715158879757, "val_acc_raw_lp": 0.45, "val_acc_implicit_reward": 0.565}
+{"step": 600, "wall_sec": 1766.21, "val_loss": 0.6627962073683739, "val_acc_raw_lp": 0.45, "val_acc_implicit_reward": 0.585}
+{"step": 650, "wall_sec": 1911.52, "val_loss": 0.662638433277607, "val_acc_raw_lp": 0.45, "val_acc_implicit_reward": 0.595}
+{"step": 700, "wall_sec": 2056.73, "val_loss": 0.6627963295578957, "val_acc_raw_lp": 0.45, "val_acc_implicit_reward": 0.585}
+{"step": 750, "wall_sec": 2200.95, "val_loss": 0.6600646094977856, "val_acc_raw_lp": 0.45, "val_acc_implicit_reward": 0.58}
+{"step": 766, "wall_sec": 2249.84, "val_loss": 0.6602751836180687, "val_acc_raw_lp": 0.45, "val_acc_implicit_reward": 0.59}

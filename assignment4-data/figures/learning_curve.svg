@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }</style>
+<line x1="75" y1="358.0" x2="875" y2="358.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="65" y="362.0" text-anchor="end" font-size="11" fill="#4b5563">3.0</text>
+<line x1="75" y1="306.7" x2="875" y2="306.7" stroke="#e5e7eb" stroke-width="1"/>
+<text x="65" y="310.7" text-anchor="end" font-size="11" fill="#4b5563">4.0</text>
+<line x1="75" y1="255.3" x2="875" y2="255.3" stroke="#e5e7eb" stroke-width="1"/>
+<text x="65" y="259.3" text-anchor="end" font-size="11" fill="#4b5563">5.0</text>
+<line x1="75" y1="204.0" x2="875" y2="204.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="65" y="208.0" text-anchor="end" font-size="11" fill="#4b5563">6.0</text>
+<line x1="75" y1="152.7" x2="875" y2="152.7" stroke="#e5e7eb" stroke-width="1"/>
+<text x="65" y="156.7" text-anchor="end" font-size="11" fill="#4b5563">7.0</text>
+<line x1="75" y1="101.3" x2="875" y2="101.3" stroke="#e5e7eb" stroke-width="1"/>
+<text x="65" y="105.3" text-anchor="end" font-size="11" fill="#4b5563">8.0</text>
+<line x1="75" y1="50.0" x2="875" y2="50.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="65" y="54.0" text-anchor="end" font-size="11" fill="#4b5563">9.0</text>
+<line x1="75.0" y1="50" x2="75.0" y2="358" stroke="#e5e7eb" stroke-width="1"/>
+<text x="75.0" y="376" text-anchor="middle" font-size="11" fill="#4b5563">0</text>
+<text x="75.0" y="391" text-anchor="middle" font-size="10" fill="#9ca3af">(0M tok)</text>
+<line x1="235.0" y1="50" x2="235.0" y2="358" stroke="#e5e7eb" stroke-width="1"/>
+<text x="235.0" y="376" text-anchor="middle" font-size="11" fill="#4b5563">400</text>
+<text x="235.0" y="391" text-anchor="middle" font-size="10" fill="#9ca3af">(33M tok)</text>
+<line x1="395.0" y1="50" x2="395.0" y2="358" stroke="#e5e7eb" stroke-width="1"/>
+<text x="395.0" y="376" text-anchor="middle" font-size="11" fill="#4b5563">800</text>
+<text x="395.0" y="391" text-anchor="middle" font-size="10" fill="#9ca3af">(66M tok)</text>
+<line x1="555.0" y1="50" x2="555.0" y2="358" stroke="#e5e7eb" stroke-width="1"/>
+<text x="555.0" y="376" text-anchor="middle" font-size="11" fill="#4b5563">1,200</text>
+<text x="555.0" y="391" text-anchor="middle" font-size="10" fill="#9ca3af">(98M tok)</text>
+<line x1="715.0" y1="50" x2="715.0" y2="358" stroke="#e5e7eb" stroke-width="1"/>
+<text x="715.0" y="376" text-anchor="middle" font-size="11" fill="#4b5563">1,600</text>
+<text x="715.0" y="391" text-anchor="middle" font-size="10" fill="#9ca3af">(131M tok)</text>
+<line x1="875.0" y1="50" x2="875.0" y2="358" stroke="#e5e7eb" stroke-width="1"/>
+<text x="875.0" y="376" text-anchor="middle" font-size="11" fill="#4b5563">2,000</text>
+<text x="875.0" y="391" text-anchor="middle" font-size="10" fill="#9ca3af">(164M tok)</text>
+<rect x="75" y="50" width="800" height="308" fill="none" stroke="#9ca3af" stroke-width="1.2"/>
+<polyline fill="none" stroke="#93c5fd" stroke-width="1.8" points="85.0,80.2 95.0,128.4 105.0,150.0 115.0,166.2 125.0,177.7 135.0,197.6 145.0,200.6 155.0,205.9 165.0,211.9 175.0,216.5 185.0,228.5 195.0,234.6 205.0,236.8 215.0,244.4 225.0,247.9 235.0,251.3 245.0,258.7 255.0,255.2 265.0,269.6 275.0,264.5 285.0,271.3 295.0,269.8 305.0,276.4 315.0,277.1 325.0,285.1 335.0,282.8 345.0,279.6 355.0,292.2 365.0,286.3 375.0,284.2 385.0,288.1 395.0,294.9 405.0,296.8 415.0,296.5 425.0,296.3 435.0,300.5 445.0,301.3 455.0,302.0 465.0,305.4 475.0,307.4 485.0,310.3 495.0,303.2 505.0,314.3 515.0,307.1 525.0,308.3 535.0,305.8 545.0,310.6 555.0,310.4 565.0,309.2 575.0,316.9 585.0,311.7 595.0,315.0 605.0,318.1 615.0,320.3 625.0,321.7 635.0,321.0 645.0,326.9 655.0,319.5 665.0,324.1 675.0,317.2 685.0,328.5 695.0,322.8 705.0,326.7 715.0,323.1 725.0,319.3 735.0,328.9 745.0,326.5 755.0,320.0 765.0,324.3 775.0,326.8 785.0,323.3 795.0,326.2 805.0,324.3 815.0,324.1 825.0,328.8 835.0,328.8 845.0,326.5 855.0,329.2 865.0,327.0 875.0,327.3"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.2" points="85.0,80.2 95.0,92.2 105.0,106.7 115.0,121.6 125.0,135.6 135.0,151.1 145.0,163.5 155.0,174.1 165.0,183.5 175.0,191.8 185.0,201.0 195.0,209.4 205.0,216.2 215.0,223.3 225.0,229.4 235.0,234.9 245.0,240.9 255.0,244.4 265.0,250.7 275.0,254.2 285.0,258.5 295.0,261.3 305.0,265.1 315.0,268.1 325.0,272.3 335.0,274.9 345.0,276.1 355.0,280.1 365.0,281.7 375.0,282.3 385.0,283.8 395.0,286.5 405.0,289.1 415.0,291.0 425.0,292.3 435.0,294.4 445.0,296.1 455.0,297.6 465.0,299.5 475.0,301.5 485.0,303.7 495.0,303.6 505.0,306.2 515.0,306.5 525.0,306.9 535.0,306.7 545.0,307.7 555.0,308.3 565.0,308.6 575.0,310.6 585.0,310.9 595.0,311.9 605.0,313.5 615.0,315.2 625.0,316.8 635.0,317.9 645.0,320.1 655.0,319.9 665.0,321.0 675.0,320.1 685.0,322.2 695.0,322.3 705.0,323.4 715.0,323.3 725.0,322.3 735.0,324.0 745.0,324.6 755.0,323.4 765.0,323.7 775.0,324.5 785.0,324.2 795.0,324.7 805.0,324.6 815.0,324.5 825.0,325.5 835.0,326.3 845.0,326.4 855.0,327.1 865.0,327.1 875.0,327.1"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.6" points="155.0,204.9 235.0,242.4 315.0,263.9 395.0,275.7 475.0,283.2 555.0,288.3 635.0,292.0 715.0,294.4 795.0,295.9 875.0,296.9"/>
+<circle cx="155.0" cy="204.9" r="4" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="235.0" cy="242.4" r="4" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="315.0" cy="263.9" r="4" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="395.0" cy="275.7" r="4" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="475.0" cy="283.2" r="4" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="555.0" cy="288.3" r="4" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="635.0" cy="292.0" r="4" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="715.0" cy="294.4" r="4" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="795.0" cy="295.9" r="4" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="875.0" cy="296.9" r="4" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<text x="867.0" y="284.9" text-anchor="end" font-size="11" font-weight="600" fill="#991b1b">Best Val: 4.1911 (PPL 66.10) @ step 2,000</text>
+<text x="460.0" y="28" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">430M GPT-2 Training &amp; Paloma C4-100 Validation Loss Curve (2× A100-40GB)</text>
+<text x="460.0" y="412" text-anchor="middle" font-size="12" fill="#374151">Optimization Step (Cumulative Tokens Sampled)</text>
+<text x="20" y="204.0" text-anchor="middle" font-size="12" fill="#374151" transform="rotate(-90 20 204.0)">Cross-Entropy Loss (nats/token)</text>
+<rect x="650" y="66" width="212" height="72" rx="6" fill="#f9fafb" stroke="#e5e7eb"/>
+<line x1="662" y1="86" x2="686" y2="86" stroke="#93c5fd" stroke-width="2"/>
+<text x="694" y="90" font-size="11" fill="#374151">Train loss (raw)</text>
+<line x1="662" y1="106" x2="686" y2="106" stroke="#2563eb" stroke-width="2.4"/>
+<text x="694" y="110" font-size="11" fill="#374151">Train loss (EMA)</text>
+<line x1="662" y1="126" x2="686" y2="126" stroke="#dc2626" stroke-width="2.6"/>
+<circle cx="674" cy="126" r="3.5" fill="#dc2626"/>
+<text x="694" y="130" font-size="11" fill="#374151">Paloma C4-100 Val loss</text>
+</svg>

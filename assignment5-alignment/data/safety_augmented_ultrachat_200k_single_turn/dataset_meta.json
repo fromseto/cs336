@@ -1,0 +1,13 @@
+{
+  "ultrachat_train_count": 207865,
+  "safety_train_count": 20900,
+  "total_train_count": 228765,
+  "ultrachat_test_count": 23110,
+  "safety_test_count": 1100,
+  "total_test_count": 24210,
+  "seed": 42,
+  "sources": [
+    "HuggingFaceH4/ultrachat_200k (train_sft / test_sft, first user-assistant turn)",
+    "https://raw.githubusercontent.com/vinid/safety-tuned-llamas/main/data/training/saferpaca_Instructions_2000.json"
+  ]
+}

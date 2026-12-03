@@ -1,0 +1,9 @@
+{
+  "initial_val_loss": 2.5536,
+  "final_val_loss": 1.6848,
+  "total_optimizer_steps": 1882,
+  "tokens_seen": 30836224,
+  "elapsed_seconds": 2256.9,
+  "avg_tokens_per_sec": 13663.1,
+  "checkpoint_dir": "/tmp/a5_checkpoints/olmo2_1b_sft"
+}

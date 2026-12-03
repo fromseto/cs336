@@ -1,0 +1,22 @@
+{
+  "sft_model_path": "/tmp/a5_checkpoints/olmo2_1b_sft",
+  "hh_dir": "data/hh",
+  "checkpoint_dir": "/tmp/a5_checkpoints/olmo2_1b_dpo",
+  "log_dir": "results/supplement/dpo",
+  "val_size": 200,
+  "max_train_examples": null,
+  "batch_size": 64,
+  "microbatch_size": 4,
+  "beta": 0.1,
+  "learning_rate": 1e-06,
+  "max_grad_norm": 1.0,
+  "max_seq_len": 768,
+  "eval_every": 50,
+  "log_every": 25,
+  "policy_gpu": 0,
+  "ref_gpu": 1,
+  "seed": 42,
+  "total_hh_single_turn": 49278,
+  "num_train_examples": 49078,
+  "total_optimizer_steps": 766
+}
